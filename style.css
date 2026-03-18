@@ -1,0 +1,190 @@
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+h4{
+    color: rgb(247, 237, 56);
+    font-family: plus-jakarta-sans, sans-serif;
+}
+
+p{
+    font-family: sans-serif;
+    color: white;
+}
+
+h3{
+    color: white;
+}
+
+h2 {
+    color: rgb(247, 237, 56);
+}
+
+.menù{
+    display: flex;              
+    gap: 20px;       
+    justify-content: center;    
+    align-items: center; 
+}
+
+.logo {
+    margin-right: auto;
+}
+
+body{
+    background-color: black;
+    background-image: url(./media/griglia.jpg);
+    background-size: cover;
+}
+
+.articoli{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    border-radius: 20px;
+    min-width: 0;
+}
+
+article img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.bottoni{
+    color: white;
+    display: flex;
+    justify-content: center;
+    background: transparent;
+}
+
+.iscriviti{
+    color: black;
+    background-color: rgb(247, 237, 56);
+    margin-left: auto;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline;
+}
+
+.iscriviti .iconafreccia{
+    width: 1em;
+    height: 1em;
+}
+
+.iscriviti:hover{
+    background-color: rgb(173, 165, 3);
+}
+
+.leggitutto{
+    color: rgb(247, 237, 56);
+    font-weight: 700;
+    background-color: transparent;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.casa{
+    color: white;
+}
+
+.blog{
+    color: rgb(247, 237, 56);
+}
+
+a{
+    text-decoration: none;
+}
+
+.leggituttobt1, .leggituttobt2, .leggituttobt3{
+    display: none;
+    margin-left: auto;
+    border: none;
+    color: rgb(247, 237, 56);
+    text-align: right;
+}
+
+.art1:hover .leggituttobt1{
+    display: block;
+ }
+
+ .art2:hover .leggituttobt2{
+    display: block;
+ }
+
+ .art3:hover .leggituttobt3{
+    display: block;
+ }
+
+ .img-cst:hover{
+transform:scale(1.02);
+ }
+
+ .img-cst{
+    transition:7ms;
+ }
+
+.tornasu{
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   width: 50px;
+   height: 50px;
+   background-color: rgb(247, 237, 56);
+   background-size: cover;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    height: 100px;
+}
+
+@media (max-width: 768px) {
+    .articoli {
+        flex-direction: column;
+        gap: 10px;;
+    }
+    
+    .logo {
+        margin-right: 0;
+        width: 80px;
+    }
+    
+    .logo img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .bottoni {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+    
+    .iscriviti {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+     .menù {
+        flex-direction: column;
+        gap: 10px;;
+    }
+}
+
+aside{
+    background-color: yellow; 
+    height: 500px;
+    width: 35%;
+    margin-left: 40px;
+}
+
+.contenitore{
+    display: flex;
+    position: relative;
+    gap: 15px;
+}
+
+
